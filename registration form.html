@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* FORM */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.inline {
+    display: flex;
+    gap: 10px;
+}
+
+/* BUTTONS */
+.buttons {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+.reset-btn {
+    background: #f44336;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Registration Form</h1>
+
+<form>
+
+<div class="form-group">
+<label>Full Name:</label>
+<input type="text" name="fullname" required>
+</div>
+
+<div class="form-group">
+<label>Password:</label>
+<input type="password" name="password" required>
+</div>
+
+<div class="form-group">
+<label>Age:</label>
+<input type="number" name="age" min="1" required>
+</div>
+
+<div class="form-group">
+<label>Date of Birth:</label>
+<input type="date" name="dob" required>
+</div>
+
+<div class="form-group">
+<label>Gender:</label>
+<div class="inline">
+<label><input type="radio" name="gender" value="Male" required> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+</div>
+</div>
+
+<div class="form-group">
+<label>Hobbies:</label>
+<div class="inline">
+<label><input type="checkbox" value="Reading"> Reading</label>
+<label><input type="checkbox" value="Sports"> Sports</label>
+<label><input type="checkbox" value="Music"> Music</label>
+</div>
+</div>
+
+<div class="form-group">
+<label>Country:</label>
+<select name="country" required>
+<option value="">Select Country</option>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>About You:</label>
+<textarea rows="4"></textarea>
+</div>
+
+<div class="buttons">
+<button type="submit" class="submit-btn">Submit</button>
+<button type="reset" class="reset-btn">Reset</button>
+</div>
+
+</form>
+</div>
+
+</body>
+</html>
